@@ -1,4 +1,4 @@
-package session11;
+package Challenges;
 
 import com.microsoft.playwright.*;
 import com.microsoft.playwright.options.AriaRole;
